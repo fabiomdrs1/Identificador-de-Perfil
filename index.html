@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identificador de Perfil</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        <h1>Identificador de Perfil</h1>
+    </header>
+    <section>
+        <div>
+            <p>Nome: <input type="text" name="nome" id="txtnome"></p>
+            <p>Data de Nascimento: <input type="date" name="nasc" id="txtnasc"></p>
+            <p>
+                <input type="button" value="Homem" id="btnhomem" onclick="selecionarGenero('Homem')">
+                <input type="button" value="Mulher" id="btnmulher" onclick="selecionarGenero('Mulher')">
+            </p>
+            <p><input type="button" value="Gerar Perfil" onclick="gerarPerfil()"></p>
+        </div>
+        <div id="res">
+            Resultado aqui...
+        </div>
+    </section>
+    <footer>&copy;Fábio Dev</footer>
+    <script src="script.js"></script>
+</body>
+</html>
